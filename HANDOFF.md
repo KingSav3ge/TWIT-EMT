@@ -3,6 +3,15 @@
 For whoever picks this project up next, person or assistant. Newest entry first. Read this,
 then [docs/PLAN.md](docs/PLAN.md) and [docs/FEATURE_MAP.md](docs/FEATURE_MAP.md).
 
+## 2026-12-27 — Claude — three ground colours put right
+
+Asked for by Ian. For the next version's changelog; no version cut.
+
+- Low fertility is 0 128 128, high fertility 101 124 0 and sparse forest 0 128 0, as M2EX and REX read them. They were swapped
+  round since 1.2.9 (commit a600f78, which followed one mod's table). `vocab.py`, tests/studio/test_ground_colours.py and both
+  agents' `campaign-and-map.md`.
+- Opening an old map changes nothing in it. Ground of these three types painted or generated with 1.2.9 to 1.3.9 needs painting again.
+
 ## 2026-12-25 — Claude — TWIT 1.3.9: a corrected notice
 
 Asked for by Ian, so that new downloads carry the corrected NOTICE.md (PR 49). Wording only; no tool changed.
